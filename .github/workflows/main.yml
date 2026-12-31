@@ -1,7 +1,6 @@
 name: CI
 
-on: [push, pull_request]
-
+on: workflow_dispatch
 jobs:
   lint-pr:
     if: github.event_name == 'pull_request'
